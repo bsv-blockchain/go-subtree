@@ -11,7 +11,7 @@ import (
 
 // GetMerkleProofForCoinbase returns a merkle proof for the coinbase transaction
 func GetMerkleProofForCoinbase(subtrees []*Subtree) ([]*chainhash.Hash, error) {
-	if len(subtrees) == 0 {
+	if len(subtrees) < 1 {
 		return nil, ErrNoSubtreesAvailable
 	}
 
