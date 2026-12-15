@@ -4,8 +4,8 @@ github.com/bsv-blockchain/go-safe-conversion v1.2.1 h1:VOdgpqpY2hYWoUOKO88QB68sr
 github.com/bsv-blockchain/go-safe-conversion v1.2.1/go.mod h1:zIf0uvTKGfwWfICEcTAj7k4RtA/6WyfQ1BcNpl2NFNI=
 github.com/bsv-blockchain/go-sdk v1.7.12 h1:vHSCmVfRS9A37WQhB2rt1XNXxjdyxyEvezTWYrV67Xo=
 github.com/bsv-blockchain/go-sdk v1.7.12/go.mod h1:SWSL3PVX9LhH8/z4est2yq41PESE28jPS2pxA4osxaw=
-github.com/bsv-blockchain/go-tx-map v1.5.2 h1:GC/I4VHkt6Jbd81kOnFKiQoBXS/gvNJtAGRtt8dL56k=
-github.com/bsv-blockchain/go-tx-map v1.5.2/go.mod h1:xvZA9R3b0dbCTPiKGI26/R34v3LzmZ+xUnJnXL6kDXo=
+github.com/bsv-blockchain/go-tx-map v1.5.3 h1:wog/npYf3gWHxZ1DOpf55Zo0BOeEzVph6mnhTRycADo=
+github.com/bsv-blockchain/go-tx-map v1.5.3/go.mod h1:4fFNJFMtM2DeyQTp+qzDlLf8H7f1pptuOAWTVa3GFF8=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/dolthub/maphash v0.1.0 h1:bsQ7JsF4FkkWyrP3oCnFJgrCUAFbFf3kOl4L/QxPDyQ=
